@@ -1,6 +1,24 @@
 Windows Mixed Reality
 ---
 
+- [*WMR* quick start guide](https://docs.unity3d.com/Manual/wmr_quick_start.html)
+
 - [Unity development overview](https://docs.microsoft.com/en-us/windows/mixed-reality/unity-development-overview)
 
 - [MixedRealityToolkit](https://github.com/Microsoft/MixedRealityToolkit-Unity)
+
+- [Package a UWP app with Visual Studio](https://docs.microsoft.com/en-us/windows/uwp/packaging/packaging-uwp-apps#configure-an-app-package)
+
+  **Selected Visual Studio is missing required components and may not be able to build the generated project.**
+
+  [[https://github.com/chaolunner/FateForSpeed/wiki/images/missing-c++-universal-windows-platform-tools.png]]
+
+  [[https://github.com/chaolunner/FateForSpeed/wiki/images/install-c++-universal-windows-platform-tools.png]]
+
+  **UWP Build Failed**
+
+  [[https://github.com/chaolunner/FateForSpeed/wiki/images/communication-blocking-file-conflict.png]]
+
+  Delete Windows.ApplicationModel.CommunicationBlocking.CommunicationBlockingContract.winmd file
+
+  [[https://github.com/chaolunner/FateForSpeed/wiki/images/delete-communication-blocking-file.png]]
