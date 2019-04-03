@@ -23,6 +23,8 @@ Windows Mixed Reality
 
   [[https://github.com/chaolunner/FateForSpeed/wiki/images/delete-communication-blocking-file.png]]
 
+- [Using SteamVR with Windows Mixed Reality](https://docs.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/using-steamvr-with-windows-mixed-reality)
+
 Magic Leap
 ---
 
