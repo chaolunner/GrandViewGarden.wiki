@@ -28,6 +28,8 @@ Windows Mixed Reality
 Magic Leap
 ---
 
+- [Setting up your device for development](https://creator.magicleap.com/learn/guides/setting-up-your-device-for-development) - Connect to computer need to turn on dev mode (maybe need to VPN, because of GFW)
+
 - [Install the Tools](https://creator.magicleap.com/learn/guides/develop-setup)
 
 - [Get a Developer Certificate](https://creator.magicleap.com/learn/guides/developer-certificates)
