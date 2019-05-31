@@ -1,25 +1,25 @@
 [Theory](https://github.com/chaolunner/CloudNotes/wiki/Unity)
 ---
 
-Cache Server
+Practice
 ---
 
-- Disable Cache Server if you can't connect server, or you save scene will be very slow!
+- Cache Server
 
-UGUI
----
+   - Disable Cache Server if you can't connect server, or you save scene will be very slow!
 
-- If you need to rotate ui, remember disable `pixel perfect` tick from canvas, or you'll find that your UI is shaking slightly
+- UGUI
 
-  [[https://github.com/chaolunner/FateForSpeed/wiki/images/UIShakingSolution.png]]
+   - If you need to rotate ui, remember disable `pixel perfect` tick from canvas, or you'll find that your UI is shaking slightly
 
-Lightmap
----
+     [[https://github.com/chaolunner/FateForSpeed/wiki/images/UIShakingSolution.png]]
 
-- The model of baking lightmap needs uv2, so if you don't add uv2 to your model, you need to turn Generate Lightmap UVs on
+- Lightmap
 
-  [[https://github.com/chaolunner/FateForSpeed/wiki/images/GenerateLightmapUVs.png]]
+   - The model of baking lightmap needs uv2, so if you don't add uv2 to your model, you need to turn Generate Lightmap UVs on
 
-- In order to minimize the number of lightmap textures, you can adjust Scale In Lightmap, default = 1
+     [[https://github.com/chaolunner/FateForSpeed/wiki/images/GenerateLightmapUVs.png]]
 
-  [[https://github.com/chaolunner/FateForSpeed/wiki/images/ScaleInLightmap.png]]
+   - In order to minimize the number of lightmap textures, you can adjust Scale In Lightmap, default = 1
+
+     [[https://github.com/chaolunner/FateForSpeed/wiki/images/ScaleInLightmap.png]]
