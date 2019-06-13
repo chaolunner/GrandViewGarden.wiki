@@ -23,3 +23,11 @@ Practice
    - In order to minimize the number of lightmap textures, you can adjust Scale In Lightmap, default = 1
 
      [[https://github.com/chaolunner/FateForSpeed/wiki/images/ScaleInLightmap.png]]
+
+- [Input](https://github.com/chaolunner/FateForSpeed/wiki/Input)
+
+- [Rendering](https://github.com/chaolunner/FateForSpeed/wiki/Rendering)
+
+- [Camera](https://github.com/chaolunner/FateForSpeed/wiki/Camera)
+
+- [XR](https://github.com/chaolunner/FateForSpeed/wiki/XR)
