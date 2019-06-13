@@ -19,7 +19,3 @@ Experiences
 - [Unity](https://github.com/chaolunner/FateForSpeed/wiki/Unity)
 - [Visual Studio](https://github.com/chaolunner/FateForSpeed/wiki/Visual-Studio)
 - [.Net](https://github.com/chaolunner/FateForSpeed/wiki/.Net)
-- [Input](https://github.com/chaolunner/FateForSpeed/wiki/Input)
-- [Rendering](https://github.com/chaolunner/FateForSpeed/wiki/Rendering)
-- [Camera](https://github.com/chaolunner/FateForSpeed/wiki/Camera)
-- [XR](https://github.com/chaolunner/FateForSpeed/wiki/XR)
