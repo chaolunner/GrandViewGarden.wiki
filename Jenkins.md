@@ -34,6 +34,14 @@ Setup Jenkins
 How to do a iOS Build
 ---
 
+- [Register a New Identifier](https://developer.apple.com/account)
+
+  [[https://github.com/chaolunner/FateForSpeed/wiki/images/apple-app-identifier.png]]
+
+- [Register a New Provisioning Profile](https://developer.apple.com/account)
+
+  [[https://github.com/chaolunner/FateForSpeed/wiki/images/apple-app-store-profile]]
+
 - `ld: could not reparse object file in bitcode bundle: 'Invalid bitcode version (Producer: '1001.0.46.4.0_0' Reader: '1000.11.45.5_0')', using libLTO version 'LLVM version 10.0.0, (clang-1000.11.45.5)' for architecture arm64`
 
   This could also happen if you have two different Xcode versions installed side by side and then building with one that points to wrong command line tools.
@@ -54,6 +62,65 @@ How to do a iOS Build
 
   [[https://github.com/chaolunner/FateForSpeed/wiki/images/xcode-ios-build.png]]
 
+  ```
+  echo "Remove old build data"
+  rm -rf ./Builds/UnityBuild
+  mkdir ./Builds/UnityBuild
+  mkdir ./Builds/${BUILD_NUMBER}
+  echo "Environment Variables"
+  env
+  ```
+
+  ```
+  -quit -batchmode -nographics -executeMethod Jenkins.CommandLineBuildiOS
+  ```
+
+  ```
+  cd "${WORKSPACE}/Builds/UnityBuild/"
+
+  xcodebuild -scheme "Unity-iPhone" archive \
+	-archivePath "${WORKSPACE}/Builds/UnityBuild/Unity-iPhone.xcarchive"\
+	-allowProvisioningUpdates \
+    #ENABLE_BITCODE="No" \
+    
+  xcodebuild -exportArchive \
+	-archivePath "${WORKSPACE}/Builds/UnityBuild/Unity-iPhone.xcarchive" \
+    -allowProvisioningUpdates \
+    -exportPath "${WORKSPACE}/Builds/${BUILD_NUMBER}" \
+    -exportOptionsPlist "${HOME}/.jenkins/ExportOptions/${ProjectName}.plist"
+  ```
+
+  **Enabled ENABLE_BITCODE="No" when 'Invalid bitcode version (Producer: '1001.0.46.4.0_0' Reader: '1000.11.45.5_0')' happened and you don't set the DEVELOPER_DIR or you have third part library that don't support bitcode!**
+
   [[https://github.com/chaolunner/FateForSpeed/wiki/images/jenkins-command-line-build-ios.png]]
 
   [[https://github.com/chaolunner/FateForSpeed/wiki/images/xcode-export-config.png]]
+
+- TestFlight
+
+  - [New App at App Store Connect](https://appstoreconnect.apple.com)
+
+    [[https://github.com/chaolunner/FateForSpeed/wiki/images/app-store-connect-new-app.png]]
+
+  - Jenkins Export Settings
+
+    [[https://github.com/chaolunner/FateForSpeed/wiki/images/xcode-upload-config.png]]
+
+  - Jenkins Upload Commands
+
+    ```
+	#Xcode10 or before
+	#ALTOOLPATH=/Applications/Xcode.app/Contents/Applications/Application\ Loader.app/Contents/Frameworks/ITunesSoftwareService.framework/Versions/A/Support/altool
+	#"${ALTOOLPATH}" --upload-app --file "${WORKSPACE}/Builds/${BUILD_NUMBER}/Unity-iPhone.ipa" --username user@apple.id --password @keychain:"Application Loader: user@apple.id"
+
+	#Xcode11 or later
+	xcrun altool --upload-app --file "${WORKSPACE}/Builds/${BUILD_NUMBER}/Unity-iPhone.ipa" --username user@apple.id --password @keychain:"Application Loader: user@apple.id"
+	```
+
+	[[https://github.com/chaolunner/FateForSpeed/wiki/images/xcode-upload-command.png]]
+
+	"Error Domain=NSCocoaErrorDomain Code=-1011 \"Authentication failed\" UserInfo={NSLocalizedDescription=Authentication failed, NSLocalizedFailureReason=Unable to get authorization for username 'user@apple.id' and password provided.}"
+
+	**The above mistake maybe is you enabled TWO-FACTOR Authentication, what you need to do is Generate APP-SPECIFIC PASSWORDS.**
+
+	[[https://github.com/chaolunner/FateForSpeed/wiki/images/generate-app-specific-password.png]]
