@@ -40,7 +40,7 @@ How to do a iOS Build
 
 - [Register a New Provisioning Profile](https://developer.apple.com/account)
 
-  [[https://github.com/chaolunner/FateForSpeed/wiki/images/apple-app-store-profile]]
+  [[https://github.com/chaolunner/FateForSpeed/wiki/images/apple-app-store-profile.png]]
 
 - `ld: could not reparse object file in bitcode bundle: 'Invalid bitcode version (Producer: '1001.0.46.4.0_0' Reader: '1000.11.45.5_0')', using libLTO version 'LLVM version 10.0.0, (clang-1000.11.45.5)' for architecture arm64`
 
