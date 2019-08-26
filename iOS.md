@@ -5,6 +5,11 @@ Xcode Download
 
 - [Xcode Releases](https://xcodereleases.com)
 
+How to Use Apple Beta software
+---
+
+- [Sign up for the Apple Beta software program](https://beta.apple.com/) 
+
 How to Use IPSW Files (Install beta version)
 ---
 
