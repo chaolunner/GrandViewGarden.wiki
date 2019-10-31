@@ -5,6 +5,7 @@ Quick Start
 
 - [Jenkins](https://github.com/chaolunner/FateForSpeed/wiki/Jenkins)
 - [Git](https://github.com/chaolunner/FateForSpeed/wiki/Git)
+- [XCode](https://github.com/chaolunner/FateForSpeed/wiki/XCode)
 
 UniEasy
 ---
