@@ -137,3 +137,12 @@ How to download an app from a web by a manifest file
   [[https://github.com/chaolunner/FateForSpeed/wiki/images/xcode-manifest-plist.png]]
 
   Add a manifest key to exportOptionsPlist.
+
+[Publish Over FTP Plugin](https://wiki.jenkins.io/display/JENKINS/Publish+Over+FTP+Plugin)
+---
+
+[[https://github.com/chaolunner/FateForSpeed/wiki/images/jenkins-ftp-transfers.png]]
+
+**Transfer Set Source files** use a path relative to the workspace.
+
+If you don't set **Remove prefix**, you will get the structure like this `/htdocs/builds/TAYCAN/Builds/${BUILD_NUMBER}/**`.
