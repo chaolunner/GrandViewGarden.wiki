@@ -130,7 +130,10 @@ How to download an app from a web by a manifest file
 
 - Create a html file
 
-  `<a href="itms-services://?action=download-manifest&url=https://.../manifest.plist">Install</a>`
+  ```
+  <link rel="apple-touch-icon" sizes="128x128" href="https://.../image512x512.png">
+  <a href="itms-services://?action=download-manifest&url=https://.../manifest.plist">Install APP</a>
+  ```
 
 - Reference [XCode build with exportOptionsPlist](https://github.com/chaolunner/FateForSpeed/wiki/XCode) 
 
