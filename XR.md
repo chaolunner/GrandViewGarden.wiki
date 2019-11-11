@@ -35,3 +35,12 @@ Magic Leap
 - [Get a Developer Certificate](https://creator.magicleap.com/learn/guides/developer-certificates)
 
 - [Build and Run a Unity App on the Device](https://creator.magicleap.com/learn/guides/sdk-deploy-unity-app-to-device)
+
+Environment Reflections don't work on iOS AR
+---
+
+For now, not sure why set the **Environmental Reflection Source** to **Skybox** but the Skybox material don't work in build. 
+
+One solution is to set the **Environmental Reflection Source** to **Custom**, and set a Cubemap.
+
+Maybe its a Unity version bug, I test at Unity2019.2.10f1 and Unity2019.2.11f1, both don't work.
