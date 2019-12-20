@@ -1,11 +1,23 @@
-[Server](https://github.com/chaolunner/ServerFramework/wiki)
+[Server Wiki](https://github.com/chaolunner/ServerFramework/wiki)
 ---
 
-- Server database backup
+Server database backup
+---
 
-  [[https://github.com/chaolunner/FateForSpeed/wiki/images/server_database_backup.png]]
+[[https://github.com/chaolunner/FateForSpeed/wiki/images/server_database_backup.png]]
 
-Client
+Client configurable items (configured in the project's **NetworkSettings.cs**)
+---
+
+- ip = server address
+
+- port = server port
+
+- mode = protocol type (Tcp / Udp)
+
+[[https://github.com/chaolunner/FateForSpeed/wiki/images/network_settings.png]]
+
+Client User Manual
 ---
 
 - Network Installer
