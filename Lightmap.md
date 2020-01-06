@@ -19,7 +19,7 @@
 
   In the case of an outdoor environment, an appropriate lightmap resolution might be be somewhere between 0.5 -1 texels per unit for large objects within the Scene, or 0.1 - 0.5 texels for the terrain.
 
-  [[https://github.com/chaolunner/FateForSpeed/wiki/images/f0715862-d5b0-4a2d-9d7e-d7ecdeefc7ec_640.jpeg.1000x0x1.webp]]
+  [[https://github.com/chaolunner/FateForSpeed/wiki/images/lightmap_resolution.jpeg]]
 
 - Indirect Resolution
 
