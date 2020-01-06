@@ -14,15 +14,7 @@ Practice
 
      [[https://github.com/chaolunner/FateForSpeed/wiki/images/UIShakingSolution.png]]
 
-- Lightmap
-
-   - The model of baking lightmap needs uv2, so if you don't add uv2 to your model, you need to turn Generate Lightmap UVs on
-
-     [[https://github.com/chaolunner/FateForSpeed/wiki/images/GenerateLightmapUVs.png]]
-
-   - In order to minimize the number of lightmap textures, you can adjust Scale In Lightmap, default = 1
-
-     [[https://github.com/chaolunner/FateForSpeed/wiki/images/ScaleInLightmap.png]]
+- [Lightmap](https://github.com/chaolunner/FateForSpeed/wiki/Lightmap)
 
 - [Input](https://github.com/chaolunner/FateForSpeed/wiki/Input)
 
