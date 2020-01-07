@@ -44,3 +44,6 @@ For now, not sure why set the **Environmental Reflection Source** to **Skybox** 
 One solution is to set the **Environmental Reflection Source** to **Custom**, and set a Cubemap.
 
 Maybe its a Unity version bug, I test at Unity2019.2.10f1 and Unity2019.2.11f1, both don't work.
+
+[Using a Vive Tracker without HMD](https://github.com/sergiobd/ViveTrackerUtilities)
+---
