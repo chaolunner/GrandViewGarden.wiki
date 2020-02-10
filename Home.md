@@ -1,4 +1,4 @@
-Welcome to the FateForSpeed wiki!
+Welcome to the GrandViewGarden wiki!
 
 Quick Start
 ---
