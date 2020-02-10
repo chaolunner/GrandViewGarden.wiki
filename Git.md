@@ -169,7 +169,7 @@ Delete GitHub wiki revisions
 # version of the content is available.
 
 # Clone the wiki.
-git clone https://github.com/chaolunner/FateForSpeed.wiki.git
+git clone https://github.com/chaolunner/GrandViewGarden.wiki.git
 
 # Remove the .git folder.
 rm -rf .git
@@ -180,6 +180,6 @@ git add .
 git commit -m "Initial commit"
 
 # Push to GitHub
-git remote add origin https://github.com/chaolunner/FateForSpeed.wiki.git
+git remote add origin https://github.com/chaolunner/GrandViewGarden.wiki.git
 git push -u --force origin master
 ```
