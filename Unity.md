@@ -1,9 +1,3 @@
-[Theory](https://github.com/chaolunner/CloudNotes/wiki/Unity)
----
-
-Practice
----
-
 - Cache Server
 
    - Disable Cache Server if you can't connect server, or you save scene will be very slow!
@@ -23,3 +17,8 @@ Practice
 - [Camera](https://github.com/chaolunner/FateForSpeed/wiki/Camera)
 
 - [XR](https://github.com/chaolunner/FateForSpeed/wiki/XR)
+
+Reference
+---
+
+- [Cloud Notes wiki Unity Page](https://github.com/chaolunner/CloudNotes/wiki/Unity)
