@@ -6,17 +6,19 @@
 
    - If you need to rotate ui, remember disable `pixel perfect` tick from canvas, or you'll find that your UI is shaking slightly
 
-     [[https://github.com/chaolunner/FateForSpeed/wiki/images/UIShakingSolution.png]]
+     [[https://github.com/chaolunner/GrandViewGarden/wiki/images/UIShakingSolution.png]]
 
-- [Lightmap](https://github.com/chaolunner/FateForSpeed/wiki/Lightmap)
+- [Lightmap](https://github.com/chaolunner/GrandViewGarden/wiki/Lightmap)
 
-- [Input](https://github.com/chaolunner/FateForSpeed/wiki/Input)
+- [Input](https://github.com/chaolunner/GrandViewGarden/wiki/Input)
 
-- [Rendering](https://github.com/chaolunner/FateForSpeed/wiki/Rendering)
+- [Rendering](https://github.com/chaolunner/GrandViewGarden/wiki/Rendering)
 
-- [Camera](https://github.com/chaolunner/FateForSpeed/wiki/Camera)
+- [Camera](https://github.com/chaolunner/GrandViewGarden/wiki/Camera)
 
-- [XR](https://github.com/chaolunner/FateForSpeed/wiki/XR)
+- [XR](https://github.com/chaolunner/GrandViewGarden/wiki/XR)
+
+- [ShareSDK](https://github.com/chaolunner/GrandViewGarden/wiki/ShareSDK)
 
 Reference
 ---

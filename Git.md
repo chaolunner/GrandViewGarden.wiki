@@ -18,7 +18,7 @@ How to Git with Unity
 
 [Here's a pretty good blog about how to configure Git](https://robots.thoughtbot.com/how-to-git-with-unity)
 
-- [Add Unity-specific .gitignore Settings](https://github.com/chaolunner/FateForSpeed/blob/develop/.gitignore)
+- [Add Unity-specific .gitignore Settings](https://github.com/chaolunner/GrandViewGarden/blob/develop/.gitignore)
 
   - [gitignore](https://github.com/github/gitignore/blob/master/Unity.gitignore)
 
@@ -40,7 +40,7 @@ How to Git with Unity
 
   - `File -> Save Project`
 
-- [Use Git Large File Storage](https://github.com/chaolunner/FateForSpeed/blob/develop/.gitattributes)
+- [Use Git Large File Storage](https://github.com/chaolunner/GrandViewGarden/blob/develop/.gitattributes)
 
   - [git-lfs](https://github.com/git-lfs/git-lfs/tree/master/docs/api)
 
@@ -51,7 +51,7 @@ Git LFS
 
   - `git lfs push --object-id origin f8efcb92cf226f3cd236f7aa4a31e5cda7cd94a89bcece6241dbfc97986fe5e4`
 
-    [[https://github.com/chaolunner/FateForSpeed/wiki/images/ObjectDoesNotExistOnTheServer.png]]
+    [[https://github.com/chaolunner/GrandViewGarden/wiki/images/ObjectDoesNotExistOnTheServer.png]]
 
   - `git lfs push --all origin master` (If such mistakes occur again and again, recommended to use this way)
 
@@ -157,7 +157,7 @@ Run all of the following commands from the terminal.
 
 - What problem you may meeting
 
-  [[https://github.com/chaolunner/FateForSpeed/wiki/images/BFGPushRejected.png]]
+  [[https://github.com/chaolunner/GrandViewGarden/wiki/images/BFGPushRejected.png]]
 
 Find more on the [Git LFS Support](https://github.com/rtyley/bfg-repo-cleaner/releases/tag/v1.12.5)
 

@@ -9,7 +9,7 @@ To create a code map in Visual Studio 2017, first install the Code Map and Live 
 
 - Scroll down to the **Code tools** section and select **Code Map** and **Live Dependency Validation**.
 
-  [[https://github.com/chaolunner/FateForSpeed/wiki/images/modeling-components.png]]
+  [[https://github.com/chaolunner/GrandViewGarden/wiki/images/modeling-components.png]]
 
 - Select **Modify**.
 
