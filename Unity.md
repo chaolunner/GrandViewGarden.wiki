@@ -9,16 +9,12 @@
      [[https://github.com/chaolunner/GrandViewGarden/wiki/images/UIShakingSolution.png]]
 
 - [Lightmap](https://github.com/chaolunner/GrandViewGarden/wiki/Lightmap)
-
 - [Input](https://github.com/chaolunner/GrandViewGarden/wiki/Input)
-
 - [Rendering](https://github.com/chaolunner/GrandViewGarden/wiki/Rendering)
-
 - [Camera](https://github.com/chaolunner/GrandViewGarden/wiki/Camera)
-
 - [XR](https://github.com/chaolunner/GrandViewGarden/wiki/XR)
-
 - [ShareSDK](https://github.com/chaolunner/GrandViewGarden/wiki/ShareSDK)
+- [EasyDecal](https://github.com/chaolunner/GrandViewGarden/wiki/EasyDecal)
 
 Reference
 ---
