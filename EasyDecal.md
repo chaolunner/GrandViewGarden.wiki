@@ -1,4 +1,4 @@
-Doc(https://github.com/chaolunner/GrandViewGarden/blob/master/Assets/nu%20Assets/Easy%20Decal/easy_decal_doc.pdf)
+[Doc](https://github.com/chaolunner/GrandViewGarden/blob/master/Assets/nu%20Assets/Easy%20Decal/easy_decal_doc.pdf)
 ---
 
 FAQ
