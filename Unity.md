@@ -2,12 +2,7 @@
 
    - Disable Cache Server if you can't connect server, or you save scene will be very slow!
 
-- UGUI
-
-   - If you need to rotate ui, remember disable `pixel perfect` tick from canvas, or you'll find that your UI is shaking slightly
-
-     [[https://github.com/chaolunner/GrandViewGarden/wiki/images/UIShakingSolution.png]]
-
+- [UGUI](https://github.com/chaolunner/GrandViewGarden/wiki/UGUI)
 - [Lightmap](https://github.com/chaolunner/GrandViewGarden/wiki/Lightmap)
 - [Input](https://github.com/chaolunner/GrandViewGarden/wiki/Input)
 - [Rendering](https://github.com/chaolunner/GrandViewGarden/wiki/Rendering)
